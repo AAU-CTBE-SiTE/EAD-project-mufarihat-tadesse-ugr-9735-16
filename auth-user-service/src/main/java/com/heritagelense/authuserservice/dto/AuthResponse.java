@@ -1,3 +1,4 @@
+
 package com.heritagelense.authuserservice.dto;
 
 import com.heritagelense.authuserservice.enums.Role;
@@ -7,5 +8,6 @@ public record AuthResponse(
         String fullName,
         String email,
         Role role,
-        String message
+        String message,
+        String token
 ) {}
